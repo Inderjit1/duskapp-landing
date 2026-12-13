@@ -1,0 +1,134 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Dusk: PMDD &amp; Mood Tracker</title>
+<style>
+:root {
+  --bg:        #F6F4FB;
+  --bg-alt:    #ECE8F6;
+  --bg-card:   #FFFFFF;
+  --text:      #1E1838;
+  --text-2:    #554C78;
+  --accent:    #5B4B9A;
+  --accent-soft: #E6E1F4;
+  --border:    #D9D3EC;
+  --hero-bg:   #1E1838;
+  --hero-text: #F1EDFB;
+  --hero-text-2: #BDB4DC;
+  --hero-border: #3A3160;
+  --radius:    8px;
+}
+@media (prefers-color-scheme: dark) {
+  :root {
+    --bg:        #14121E;
+    --bg-alt:    #1C1A2B;
+    --bg-card:   #221F31;
+    --text:      #EEEAFB;
+    --text-2:    #A9A2CC;
+    --accent:    #A99BE0;
+    --accent-soft: #2D2848;
+    --border:    #332E52;
+  }
+}
+:root[data-theme="dark"] {
+  --bg:        #14121E;
+  --bg-alt:    #1C1A2B;
+  --bg-card:   #221F31;
+  --text:      #EEEAFB;
+  --text-2:    #A9A2CC;
+  --accent:    #A99BE0;
+  --accent-soft: #2D2848;
+  --border:    #332E52;
+}
+:root[data-theme="light"] {
+  --bg:        #F6F4FB;
+  --bg-alt:    #ECE8F6;
+  --bg-card:   #FFFFFF;
+  --text:      #1E1838;
+  --text-2:    #554C78;
+  --accent:    #5B4B9A;
+  --accent-soft: #E6E1F4;
+  --border:    #D9D3EC;
+}
+*, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+body {
+  font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+  background: var(--bg);
+  color: var(--text);
+  line-height: 1.65;
+  font-size: 16px;
+}
+a { color: var(--accent); }
+.nav {
+  background: var(--hero-bg);
+  border-bottom: 1px solid var(--hero-border);
+}
+.nav-inner {
+  display: flex; align-items: center; justify-content: space-between;
+  max-width: 760px; margin: 0 auto; padding: 0 24px;
+  height: 60px;
+}
+.nav-logo {
+  font-family: 'Palatino Linotype', Palatino, Georgia, serif;
+  font-size: 1.35rem; font-weight: 700;
+  color: var(--hero-text); letter-spacing: -0.01em;
+}
+.nav-logo span { color: #E39A7B; }
+.nav-back { font-size: 0.85rem; color: var(--hero-text-2); text-decoration: none; }
+.container { max-width: 760px; margin: 0 auto; padding: 64px 24px 96px; }
+h1 {
+  font-family: 'Palatino Linotype', Palatino, 'Book Antiqua', Georgia, serif;
+  font-size: clamp(1.8rem, 4vw, 2.6rem); font-weight: 700; letter-spacing: -0.02em;
+  margin-bottom: 8px;
+}
+.updated { font-size: 0.85rem; color: var(--text-2); margin-bottom: 40px; }
+h2 {
+  font-size: 1.2rem; font-weight: 600; margin: 36px 0 12px;
+}
+p, li { color: var(--text-2); font-size: 0.96rem; margin-bottom: 14px; }
+ul { padding-left: 22px; margin-bottom: 14px; }
+strong { color: var(--text); }
+.callout {
+  background: var(--accent-soft);
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+  padding: 18px 22px;
+  margin: 24px 0;
+}
+.callout p { color: var(--text); margin-bottom: 0; }
+footer {
+  border-top: 1px solid var(--border);
+  padding: 32px 24px;
+  text-align: center;
+  font-size: 0.82rem;
+  color: var(--text-2);
+}
+</style>
+<style>
+.hero{max-width:720px;margin:0 auto;padding:64px 24px 24px;text-align:center}
+.hero h1{font-size:40px;line-height:1.15;margin-bottom:16px}
+.hero p{color:var(--text-2);font-size:18px}
+.grid{max-width:720px;margin:24px auto;padding:0 24px;display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:16px}
+.card{background:var(--bg-card);border:1px solid var(--border);border-radius:12px;padding:20px}
+.card h3{font-size:16px;margin-bottom:6px}.card p{color:var(--text-2);font-size:15px}
+.foot{max-width:720px;margin:40px auto;padding:0 24px 40px;color:var(--text-2);font-size:14px;text-align:center}
+</style>
+</head>
+<body>
+<section class="hero">
+<h1>Dusk</h1>
+<p>A private PMDD diary. Rate your mood and symptoms each day, log your period, and see how your days change before it. Bring two cycles of ratings to your doctor.</p>
+</section>
+<section class="grid">
+<div class="card"><h3>Rate your day in a minute</h3><p>Eleven symptoms rated 0 to 5, plus how much it got in the way of work, home and relationships.</p></div>
+<div class="card"><h3>Before and after your period</h3><p>See your ratings before your period compared with after it, cycle by cycle.</p></div>
+<div class="card"><h3>Plan ahead</h3><p>Dusk estimates when your harder days usually start. Write what helps on a calm day and read it when you need it.</p></div>
+<div class="card"><h3>Doctor report</h3><p>A PDF or CSV of your daily ratings across cycles, with your questions at the top (Dusk+).</p></div>
+<div class="card"><h3>Support when you need it</h3><p>A Need support now screen with the 988 Suicide &amp; Crisis Lifeline, Crisis Text Line and a worldwide helpline finder.</p></div>
+<div class="card"><h3>Private by design</h3><p>No account, no ads. Your entries stay on your iPhone; only anonymous app-usage counts are sent, and you can turn them off.</p></div>
+</section>
+<p class="foot"><a href="support.html">Support</a> · <a href="privacy.html">Privacy Policy</a> · <a href="terms.html">Terms of Use</a><br>© 2026 Dusk. Dusk is a tracking tool, not medical advice. It does not diagnose PMDD.</p>
+</body>
+</html>

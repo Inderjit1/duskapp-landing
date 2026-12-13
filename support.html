@@ -1,0 +1,170 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Support — Dusk</title>
+<style>
+:root {
+  --bg:        #F6F4FB;
+  --bg-alt:    #ECE8F6;
+  --bg-card:   #FFFFFF;
+  --text:      #1E1838;
+  --text-2:    #554C78;
+  --accent:    #5B4B9A;
+  --accent-soft: #E6E1F4;
+  --border:    #D9D3EC;
+  --hero-bg:   #1E1838;
+  --hero-text: #F1EDFB;
+  --hero-text-2: #BDB4DC;
+  --hero-border: #3A3160;
+  --radius:    8px;
+}
+@media (prefers-color-scheme: dark) {
+  :root {
+    --bg:        #14121E;
+    --bg-alt:    #1C1A2B;
+    --bg-card:   #221F31;
+    --text:      #EEEAFB;
+    --text-2:    #A9A2CC;
+    --accent:    #A99BE0;
+    --accent-soft: #2D2848;
+    --border:    #332E52;
+  }
+}
+:root[data-theme="dark"] {
+  --bg:        #14121E;
+  --bg-alt:    #1C1A2B;
+  --bg-card:   #221F31;
+  --text:      #EEEAFB;
+  --text-2:    #A9A2CC;
+  --accent:    #A99BE0;
+  --accent-soft: #2D2848;
+  --border:    #332E52;
+}
+:root[data-theme="light"] {
+  --bg:        #F6F4FB;
+  --bg-alt:    #ECE8F6;
+  --bg-card:   #FFFFFF;
+  --text:      #1E1838;
+  --text-2:    #554C78;
+  --accent:    #5B4B9A;
+  --accent-soft: #E6E1F4;
+  --border:    #D9D3EC;
+}
+*, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+body {
+  font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+  background: var(--bg);
+  color: var(--text);
+  line-height: 1.65;
+  font-size: 16px;
+}
+a { color: var(--accent); }
+.nav {
+  background: var(--hero-bg);
+  border-bottom: 1px solid var(--hero-border);
+}
+.nav-inner {
+  display: flex; align-items: center; justify-content: space-between;
+  max-width: 760px; margin: 0 auto; padding: 0 24px;
+  height: 60px;
+}
+.nav-logo {
+  font-family: 'Palatino Linotype', Palatino, Georgia, serif;
+  font-size: 1.35rem; font-weight: 700;
+  color: var(--hero-text); letter-spacing: -0.01em;
+}
+.nav-logo span { color: #E39A7B; }
+.nav-back { font-size: 0.85rem; color: var(--hero-text-2); text-decoration: none; }
+.container { max-width: 760px; margin: 0 auto; padding: 64px 24px 96px; }
+h1 {
+  font-family: 'Palatino Linotype', Palatino, 'Book Antiqua', Georgia, serif;
+  font-size: clamp(1.8rem, 4vw, 2.6rem); font-weight: 700; letter-spacing: -0.02em;
+  margin-bottom: 8px;
+}
+.updated { font-size: 0.85rem; color: var(--text-2); margin-bottom: 40px; }
+h2 {
+  font-size: 1.2rem; font-weight: 600; margin: 36px 0 12px;
+}
+p, li { color: var(--text-2); font-size: 0.96rem; margin-bottom: 14px; }
+ul { padding-left: 22px; margin-bottom: 14px; }
+strong { color: var(--text); }
+.callout {
+  background: var(--accent-soft);
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+  padding: 18px 22px;
+  margin: 24px 0;
+}
+.callout p { color: var(--text); margin-bottom: 0; }
+.faq-item { margin-bottom: 24px; }
+.faq-item h3 { font-size: 1rem; font-weight: 600; color: var(--text); margin-bottom: 6px; }
+footer {
+  border-top: 1px solid var(--border);
+  padding: 32px 24px;
+  text-align: center;
+  font-size: 0.82rem;
+  color: var(--text-2);
+}
+</style>
+</head>
+<body>
+
+<nav class="nav">
+  <div class="nav-inner">
+    <div class="nav-logo">Dusk<span>.</span></div>
+    <a class="nav-back" href="index.html">&larr; Back to Dusk</a>
+  </div>
+</nav>
+
+<div class="container">
+  <h1>Support</h1>
+  <p class="updated">Last updated: December 12, 2026</p>
+
+  <div class="callout">
+    <p><strong>Need help?</strong> Email <a href="mailto:michaelsingh790@gmail.com">michaelsingh790@gmail.com</a> and we'll respond within 24 hours.</p>
+  </div>
+
+  <h2>Frequently Asked Questions</h2>
+
+  <div class="faq-item">
+    <h3>Is my data private?</h3>
+    <p>Yes. Dusk stores all of your health data locally on your iPhone using Apple's SwiftData framework, and there is no account or sign-in. The only thing sent off your phone is anonymous app-usage counts (such as "a rating was saved"), which never include health information. See our <a href="privacy.html">Privacy Policy</a> for full details.</p>
+  </div>
+
+  <div class="faq-item">
+    <h3>How do I cancel or manage my Dusk+ subscription?</h3>
+    <p>Subscriptions are managed entirely through Apple. On your iPhone, go to Settings &rarr; your name &rarr; Subscriptions, select Dusk, and change or cancel your plan there. Cancelling doesn't delete any of your data.</p>
+  </div>
+
+  <div class="faq-item">
+    <h3>How do I export my data for a doctor's appointment?</h3>
+    <p>Open the app, go to Settings, and use the Export Reports feature to generate a PDF or CSV of your daily ratings across cycles, before and after your period, plus cycle history and medications.</p>
+  </div>
+
+  <div class="faq-item">
+    <h3>I'm struggling right now. What should I do?</h3>
+    <p>If you are thinking about hurting yourself or feel unsafe, call or text 988 (US), text HOME to 741741, or find a helpline in your country at <a href="https://findahelpline.com">findahelpline.com</a>. In an emergency, call your local emergency number. The app has a Need support now screen with the same links.</p>
+  </div>
+
+  <div class="faq-item">
+    <h3>I found a bug or have a feature request.</h3>
+    <p>Email <a href="mailto:michaelsingh790@gmail.com">michaelsingh790@gmail.com</a> with as much detail as you can (what you were doing, what you expected, what happened instead) and we'll take a look.</p>
+  </div>
+
+  <div class="faq-item">
+    <h3>Does Dusk provide medical advice?</h3>
+    <p>No. Dusk is a personal tracking tool. Dusk does not diagnose PMDD or recommend treatment. Only a clinician can diagnose PMDD. Always discuss your ratings with a qualified healthcare provider.</p>
+  </div>
+
+  <h2>Contact</h2>
+  <p>For anything else, reach us at <a href="mailto:michaelsingh790@gmail.com">michaelsingh790@gmail.com</a>.</p>
+</div>
+
+<footer>
+  &copy; 2026 Dusk. Not medical advice.
+</footer>
+
+</body>
+</html>
